@@ -4,7 +4,9 @@ The haversine formula determines distance between two coordinates of points on a
 Haversine formula( from https://www.movable-type.co.uk/scripts/latlong.html):
 
 a = sin²(Δφ/2) + cos φ1 ⋅ cos φ2 ⋅ sin²(Δλ/2)
+
 c = 2 ⋅ atan2( √a, √(1−a) )
+
 d = R ⋅ c
 
 where  φ is latitude, λ is longitude, R is earth’s radius (mean radius = 6,371km).
